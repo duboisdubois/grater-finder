@@ -1,0 +1,10 @@
+.env
+.state.json
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Reference photos stay out of the public repo
+reference/*
+!reference/README.md
